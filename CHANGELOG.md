@@ -1,7 +1,8 @@
 # Changelog
 
-The lamina crates (lamina-units, lamina-core, lamina-materials, lamina-mode) are
-released in step until 1.0. Each entry names any shared convention it changes.
+The Lamina crates use independent package versions. Compatibility is validated
+for an explicit source/artifact tuple; it does not require equal version numbers.
+Each entry names any shared convention it changes.
 
 ## Unreleased
 
